@@ -1,0 +1,53 @@
+.searched-movies-container {
+  background-color: #0f0f1a;
+  min-height: 100vh;
+  padding: 24px 16px;
+  color: #ffffff;
+  font-family: 'Roboto', sans-serif;
+}
+
+.searched-movies-container > h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-top: 0;
+  margin-bottom: 24px;
+}
+
+.searched-movies-container ul {
+  list-style-type: none;
+  padding-left: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+.empty-view-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  text-align: center;
+}
+
+.empty-view-container h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.empty-view-container p {
+  font-size: 16px;
+  color: #94a3b8;
+  margin: 0;
+}

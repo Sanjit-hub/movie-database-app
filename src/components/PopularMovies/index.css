@@ -1,0 +1,30 @@
+.popular-movies-container {
+  width: 100%;
+  margin: 0 auto;
+  padding: 24px 16px;
+  background-color: #0f0f1a;
+  min-height: 100vh;
+}
+
+.popular-movies-container h1 {
+  margin: 0 0 24px 0;
+  color: #eaeaea;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.loader-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+.popular-movies-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}

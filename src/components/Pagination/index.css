@@ -1,0 +1,42 @@
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 32px 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+.control-btn {
+  background-color: #e11d48;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.control-btn:active {
+  transform: scale(0.97);
+}
+
+.control-btn:disabled {
+  background-color: #272b3d;
+  color: #64748b;
+  cursor: not-allowed;
+}
+
+.page-no {
+  background-color: #1e2130;
+  color: #ffffff;
+  border: 1px solid #2d3246;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-size: 15px;
+  font-weight: 700;
+  margin: 0;
+  min-width: 44px;
+  text-align: center;
+}
